@@ -164,5 +164,5 @@ The project was developed using Google Colab.
 
 ## Author
 
-Aashka Tamrakar · [gmail](aashkatamrakar@gmail.com)
+Aashka Tamrakar 
 
