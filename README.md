@@ -130,7 +130,7 @@ The seven clusters represent different groups of songs with similar audio charac
 ![Boxplots by genre](figures/boxplots.png)
 
 **Popularity distribution and its correlation with audio features**
-![Popularity](figures/popularity.png)
+![Popularity](figures/figures/popularity.png)
 
 ### Clustering and dimensionality reduction
 **Choosing the number of clusters (elbow method and silhouette score)**
