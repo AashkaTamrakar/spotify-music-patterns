@@ -115,39 +115,39 @@ The seven clusters represent different groups of songs with similar audio charac
 
 ### Exploratory data analysis
 **Distributions of the nine audio features**
-![Feature distributions](figures/feature_distributions.png)
+![Feature distributions](figures/figures/feature_distributions.png)
 
 **Correlation between audio features**
-![Correlation heatmap](figures/correlation_heatmap.png)
+![Correlation heatmap](figures/figures/correlation_heatmap.png)
 
 **Danceability vs energy, and valence vs energy**
-![Scatterplots](figures/scatterplot.png)
+![Scatterplots](figures/figures/scatterplot.png)
 
 **Top genres by average danceability and acousticness**
-![Genre comparisons](figures/genrecomparisons.png)
+![Genre comparisons](figures/figures/genrecomparisons.png)
 
 **Spread of danceability and acousticness within selected genres**
-![Boxplots by genre](figures/boxplots.png)
+![Boxplots by genre](figures/figures/boxplots.png)
 
 **Popularity distribution and its correlation with audio features**
 ![Popularity](figures/figures/popularity.png)
 
 ### Clustering and dimensionality reduction
 **Choosing the number of clusters (elbow method and silhouette score)**
-![Elbow and silhouette](figures/clustering.png)
+![Elbow and silhouette](figures/figures/clustering.png)
 
 **Clusters shown on the first two principal components**
-![PCA clusters](figures/pca_clusters.png)
+![PCA clusters](figures/figures/pca_clusters.png)
 
 ### Cluster interpretation
 **Standardised feature profile of each cluster**
-![Cluster profiles](figures/clusterprofiles.png)
+![Cluster profiles](figures/figures/clusterprofiles.png)
 
 **Share of each genre's songs in each cluster**
-![Genre by cluster](figures/genrebycluster.png)
+![Genre by cluster](figures/figures/genrebycluster.png)
 
 **Popularity by cluster, with and without zero-popularity songs**
-![Popularity by cluster](figures/popularitybycluster.png)
+![Popularity by cluster](figures/figures/popularitybycluster.png)
 
 ## Tools and Technologies
 
